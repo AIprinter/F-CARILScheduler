@@ -1,0 +1,1 @@
+This paper presents the implementation of F-CARL (Fuzzy-enhanced Cost-Aware Reinforcement Learning) in Apache Hadoop YARN. The scheduler is developed by modifying the native FIFO Scheduler. It combines Graph Neural Networks, Fuzzy Logic, and Reinforcement Learning to achieve intelligent and cost-aware job scheduling.
